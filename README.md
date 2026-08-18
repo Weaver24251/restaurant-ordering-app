@@ -20,4 +20,4 @@ A web-based ordering app for a restaurant, built with vanilla HTML, CSS, and Jav
 - Figma (design spec)
 
 ## Status
-🚧 In progress - part of my full-stack developer journey
+Completed
